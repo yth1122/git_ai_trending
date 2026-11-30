@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "prev": [
     "2026-10-02",
     "2026-10-07",
@@ -44,69 +44,70 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "daily": [
     {
       "owner": "elementalsouls",
       "repo": "Claude-BugHunter",
       "lang": "Python",
-      "stars": 27329,
-      "delta": 1367,
+      "stars": 28616,
+      "delta": 1221,
       "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "streak": 11
+      "streak": 12
     },
     {
       "owner": "obra",
       "repo": "superpowers",
       "lang": "Shell",
-      "stars": 329136,
-      "delta": 819,
+      "stars": 329897,
+      "delta": 826,
       "desc_en": "An agentic skills framework & software development methodology that works.",
-      "streak": 22
+      "streak": 23
     },
     {
       "owner": "HKUDS",
       "repo": "CLI-Anything",
       "lang": "Python",
-      "stars": 67543,
-      "delta": 561,
+      "stars": 68180,
+      "delta": 622,
       "desc_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "streak": 16
+      "streak": 17
     },
     {
       "owner": "jingyaogong",
       "repo": "minimind",
       "lang": "Python",
-      "stars": 72570,
-      "delta": 395,
+      "stars": 72987,
+      "delta": 353,
       "desc_en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "streak": 10
+      "streak": 11
     },
     {
       "owner": "cursor",
       "repo": "plugins",
       "lang": "TypeScript",
-      "stars": 20199,
-      "delta": 215,
+      "stars": 20384,
+      "delta": 175,
       "desc_en": "Cursor plugin specification and official plugins",
-      "streak": 19
+      "streak": 20
     },
     {
       "owner": "firecrawl",
       "repo": "firecrawl",
       "lang": "TypeScript",
-      "stars": 212311,
-      "delta": 717,
+      "stars": 212982,
+      "delta": 655,
       "desc_en": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "streak": 9
+      "streak": 10
     },
     {
       "owner": "nginx",
       "repo": "nginx",
       "lang": "C",
-      "stars": 33760,
-      "delta": 135,
+      "stars": 33875,
+      "delta": 94,
       "desc_en": "The official NGINX Open Source repository.",
       "streak": 0
     },
@@ -114,62 +115,62 @@
       "owner": "openvinotoolkit",
       "repo": "openvino",
       "lang": "C++",
-      "stars": 13038,
-      "delta": 113,
+      "stars": 13165,
+      "delta": 101,
       "desc_en": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "streak": 10
+      "streak": 11
     },
     {
       "owner": "cathrynlavery",
       "repo": "diagram-design",
       "lang": "HTML",
-      "stars": 74941,
-      "delta": 495,
+      "stars": 75501,
+      "delta": 530,
       "desc_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "streak": 19
+      "streak": 20
     },
     {
       "owner": "mvanhorn",
       "repo": "last30days-skill",
       "lang": "Python",
-      "stars": 76864,
-      "delta": 513,
+      "stars": 77488,
+      "delta": 552,
       "desc_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "streak": 12
+      "streak": 13
     },
     {
       "owner": "google-labs-code",
       "repo": "stitch-skills",
       "lang": "TypeScript",
-      "stars": 13907,
-      "delta": 293,
+      "stars": 14311,
+      "delta": 332,
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "streak": 13
+      "streak": 14
     },
     {
       "owner": "mjmirza",
       "repo": "app-store-compliance",
       "lang": "Shell",
-      "stars": 8605,
-      "delta": 908,
+      "stars": 9192,
+      "delta": 715,
       "desc_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "streak": 9
+      "streak": 10
     },
     {
       "owner": "Tracer-Cloud",
       "repo": "opensre",
       "lang": "Python",
-      "stars": 16417,
-      "delta": 272,
+      "stars": 16715,
+      "delta": 309,
       "desc_en": "The open-source agent for CI/CD reliability.",
-      "streak": 9
+      "streak": 10
     },
     {
       "owner": "toeverything",
       "repo": "AFFiNE",
       "lang": "TypeScript",
-      "stars": 79904,
-      "delta": 498,
+      "stars": 80365,
+      "delta": 458,
       "desc_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "streak": 0
     },
@@ -177,8 +178,8 @@
       "owner": "XiaoYouChR",
       "repo": "Ghost-Downloader-3",
       "lang": "Python",
-      "stars": 20500,
-      "delta": 654,
+      "stars": 21129,
+      "delta": 614,
       "desc_en": "The only downloader you need. 下载器的集大成者。",
       "streak": 0
     },
@@ -186,10 +187,10 @@
       "owner": "zhouxiaoka",
       "repo": "autoclip",
       "lang": "Python",
-      "stars": 18132,
-      "delta": 513,
+      "stars": 18655,
+      "delta": 557,
       "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "streak": 9
+      "streak": 10
     }
   ],
   "weekly": [
@@ -197,26 +198,26 @@
       "owner": "backnotprop",
       "repo": "plannotator",
       "lang": "TypeScript",
-      "stars": 15563,
-      "delta": 1487,
+      "stars": 15697,
+      "delta": 1370,
       "desc_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "streak": 15
+      "streak": 16
     },
     {
       "owner": "google-labs-code",
       "repo": "stitch-skills",
       "lang": "TypeScript",
-      "stars": 13907,
-      "delta": 2587,
+      "stars": 14311,
+      "delta": 2387,
       "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "streak": 13
+      "streak": 14
     },
     {
       "owner": "GoogleChrome",
       "repo": "modern-web-guidance-src",
       "lang": "TypeScript",
-      "stars": 11625,
-      "delta": 1866,
+      "stars": 11774,
+      "delta": 1662,
       "desc_en": "Keep your coding agent up to date with the latest web best practices",
       "streak": 10
     },
@@ -224,62 +225,62 @@
       "owner": "n8n-io",
       "repo": "nod",
       "lang": "TypeScript",
-      "stars": 4862,
-      "delta": 1695,
+      "stars": 5255,
+      "delta": 2065,
       "desc_en": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "streak": 3
+      "streak": 4
     },
     {
       "owner": "alibaba",
       "repo": "open-code-review",
       "lang": "Go",
-      "stars": 57083,
-      "delta": 2117,
+      "stars": 57244,
+      "delta": 1958,
       "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "streak": 15
+      "streak": 16
     },
     {
       "owner": "mvanhorn",
       "repo": "last30days-skill",
       "lang": "Python",
-      "stars": 76864,
-      "delta": 5043,
+      "stars": 77488,
+      "delta": 4898,
       "desc_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "streak": 12
+      "streak": 13
     },
     {
       "owner": "ChromeDevTools",
       "repo": "chrome-devtools-mcp",
       "lang": "TypeScript",
-      "stars": 59723,
-      "delta": 1105,
+      "stars": 59830,
+      "delta": 1061,
       "desc_en": "Chrome DevTools for coding agents",
-      "streak": 15
+      "streak": 16
     },
     {
       "owner": "tradermonty",
       "repo": "claude-trading-skills",
       "lang": "Python",
-      "stars": 8844,
-      "delta": 1279,
+      "stars": 9061,
+      "delta": 1220,
       "desc_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "streak": 15
+      "streak": 16
     },
     {
       "owner": "ag-ui-protocol",
       "repo": "ag-ui",
       "lang": "TypeScript",
-      "stars": 22074,
-      "delta": 1105,
+      "stars": 22169,
+      "delta": 1035,
       "desc_en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "streak": 14
+      "streak": 15
     },
     {
       "owner": "meta",
       "repo": "astryx",
       "lang": "TypeScript",
-      "stars": 33703,
-      "delta": 2042,
+      "stars": 33878,
+      "delta": 1803,
       "desc_en": "An open source design system that's fully customizable and agent ready",
       "streak": 11
     },
@@ -287,8 +288,8 @@
       "owner": "pookjw",
       "repo": "HermesEnabler",
       "lang": "Objective-C",
-      "stars": 2606,
-      "delta": 277,
+      "stars": 2639,
+      "delta": 251,
       "desc_en": "Enable Hermès Watch Faces on any Apple Watch devices",
       "streak": 0
     },
@@ -296,8 +297,8 @@
       "owner": "we-promise",
       "repo": "sure",
       "lang": "Ruby",
-      "stars": 18338,
-      "delta": 1285,
+      "stars": 18454,
+      "delta": 1190,
       "desc_en": "The personal finance app for everyone (by everyone)",
       "streak": 0
     },
@@ -305,28 +306,28 @@
       "owner": "obsidianmd",
       "repo": "obsidian-skills",
       "lang": "Shell",
-      "stars": 54619,
-      "delta": 1179,
+      "stars": 55046,
+      "delta": 1465,
       "desc_en": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "streak": 2
+      "streak": 3
     },
     {
       "owner": "dream-num",
       "repo": "univer",
       "lang": "TypeScript",
-      "stars": 32081,
-      "delta": 1163,
+      "stars": 32150,
+      "delta": 1068,
       "desc_en": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "streak": 15
+      "streak": 16
     },
     {
       "owner": "kajisho5",
       "repo": "ffmpeg-skill",
       "lang": "Python",
-      "stars": 12299,
-      "delta": 3065,
+      "stars": 12662,
+      "delta": 3016,
       "desc_en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "streak": 10
+      "streak": 11
     }
   ]
 }
