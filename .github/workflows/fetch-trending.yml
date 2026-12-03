@@ -4,7 +4,7 @@ name: fetch-trending
 
 on:
   schedule:
-    - cron: "0 19 * * *" # 한국 시간 04:00. Actions 예약 실행은 3~4시간씩 밀려서, 예약 작업(14:00)과 10시간 간격을 둠
+    - cron: "17 19 * * *" # 한국 시간 04:17. raw.json이 push되면 예약 작업이 GitHub 이벤트로 바로 실행됨
   workflow_dispatch:
   push:
     branches: [main]
