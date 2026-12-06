@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "prev": [
     "2026-10-02",
     "2026-10-07",
@@ -50,107 +50,135 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "daily": [
+    {
+      "owner": "Infisical",
+      "repo": "infisical",
+      "lang": "TypeScript",
+      "stars": 31974,
+      "delta": 499,
+      "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "streak": 0
+    },
+    {
+      "owner": "jundot",
+      "repo": "omlx",
+      "lang": "Python",
+      "stars": 24484,
+      "delta": 81,
+      "desc_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "streak": 0
+    },
+    {
+      "owner": "unslothai",
+      "repo": "unsloth",
+      "lang": "Python",
+      "stars": 81220,
+      "delta": 181,
+      "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "streak": 0
+    },
     {
       "owner": "mattpocock",
       "repo": "skills",
       "lang": "Shell",
-      "stars": 339572,
-      "delta": 694,
+      "stars": 340493,
+      "delta": 1125,
       "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
-      "streak": 20
+      "streak": 21
     },
     {
       "owner": "bitcoin",
       "repo": "bitcoin",
       "lang": "C++",
-      "stars": 91041,
-      "delta": 49,
+      "stars": 91311,
+      "delta": 307,
       "desc_en": "Bitcoin Core integration/staging tree",
       "streak": 0
     },
     {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "lang": "TypeScript",
-      "stars": 17228,
-      "delta": 231,
-      "desc_en": "The Open Standard for Generative UI",
+      "owner": "Niko1221",
+      "repo": "Strata",
+      "lang": "C++",
+      "stars": 51999,
+      "delta": 804,
+      "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "streak": 0
     },
     {
-      "owner": "andrewyng",
-      "repo": "openworker",
-      "lang": "Python",
-      "stars": 20428,
-      "delta": 297,
-      "desc_en": "",
-      "streak": 0
-    },
-    {
-      "owner": "Universidade-Livre",
-      "repo": "ciencia-da-computacao",
-      "lang": "-",
-      "stars": 21317,
-      "delta": 59,
-      "desc_en": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "streak": 0
-    },
-    {
-      "owner": "ravindu644",
-      "repo": "Droidspaces-OSS",
-      "lang": "Kotlin",
-      "stars": 3089,
-      "delta": 135,
-      "desc_en": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "streak": 0
-    },
-    {
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
-      "lang": "Python",
-      "stars": 7208,
-      "delta": 28,
-      "desc_en": "Autonomous Hacking Agent for Red Team",
-      "streak": 0
-    },
-    {
-      "owner": "Infisical",
-      "repo": "infisical",
-      "lang": "TypeScript",
-      "stars": 31385,
-      "delta": 66,
-      "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "streak": 0
+      "owner": "ggml-org",
+      "repo": "llama.cpp",
+      "lang": "C++",
+      "stars": 137640,
+      "delta": 173,
+      "desc_en": "LLM inference in C/C++",
+      "streak": 1
     },
     {
       "owner": "cursor",
       "repo": "plugins",
       "lang": "TypeScript",
-      "stars": 21661,
-      "delta": 279,
+      "stars": 21898,
+      "delta": 274,
       "desc_en": "Cursor plugin specification and official plugins",
-      "streak": 24
+      "streak": 25
+    },
+    {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "lang": "TypeScript",
+      "stars": 18220,
+      "delta": 964,
+      "desc_en": "The Open Standard for Generative UI",
+      "streak": 1
+    },
+    {
+      "owner": "Alishahryar1",
+      "repo": "free-claude-code",
+      "lang": "Python",
+      "stars": 77285,
+      "delta": 397,
+      "desc_en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "streak": 2
+    },
+    {
+      "owner": "figma",
+      "repo": "mcp-server-guide",
+      "lang": "Python",
+      "stars": 2396,
+      "delta": 14,
+      "desc_en": "A guide on how to use the Figma MCP server",
+      "streak": 0
     },
     {
       "owner": "ChromeDevTools",
       "repo": "chrome-devtools-mcp",
       "lang": "TypeScript",
-      "stars": 60616,
-      "delta": 158,
+      "stars": 60984,
+      "delta": 345,
       "desc_en": "Chrome DevTools for coding agents",
-      "streak": 20
+      "streak": 21
     },
     {
-      "owner": "TauricResearch",
-      "repo": "TradingAgents",
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "lang": "-",
+      "stars": 134822,
+      "delta": 1600,
+      "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "streak": 1
+    },
+    {
+      "owner": "ArnasDon",
+      "repo": "wacrm",
       "lang": "TypeScript",
-      "stars": 125133,
-      "delta": 215,
-      "desc_en": "TradingAgents: Towards Agentic Finance Research",
-      "streak": 8
+      "stars": 3272,
+      "delta": 167,
+      "desc_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "streak": 0
     }
   ],
   "weekly": [
@@ -158,127 +186,118 @@
       "owner": "anthropics",
       "repo": "formal-math",
       "lang": "Lean",
-      "stars": 1921,
-      "delta": 761,
+      "stars": 2030,
+      "delta": 864,
       "desc_en": "",
-      "streak": 0
+      "streak": 1
     },
     {
       "owner": "p-e-w",
       "repo": "heretic",
       "lang": "Python",
-      "stars": 45498,
-      "delta": 2050,
+      "stars": 45720,
+      "delta": 2158,
       "desc_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "streak": 2
-    },
-    {
-      "owner": "elementalsouls",
-      "repo": "Claude-BugHunter",
-      "lang": "Python",
-      "stars": 35321,
-      "delta": 9864,
-      "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "streak": 16
-    },
-    {
-      "owner": "zhouxiaoka",
-      "repo": "autoclip",
-      "lang": "Python",
-      "stars": 22098,
-      "delta": 4676,
-      "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "streak": 14
-    },
-    {
-      "owner": "mvanhorn",
-      "repo": "last30days-skill",
-      "lang": "Python",
-      "stars": 80700,
-      "delta": 4550,
-      "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "streak": 17
+      "streak": 3
     },
     {
       "owner": "VoltAgent",
       "repo": "awesome-design-md",
       "lang": "-",
-      "stars": 133493,
-      "delta": 3289,
+      "stars": 134822,
+      "delta": 4625,
       "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "streak": 0
+      "streak": 1
+    },
+    {
+      "owner": "mvanhorn",
+      "repo": "last30days-skill",
+      "lang": "Python",
+      "stars": 81070,
+      "delta": 4425,
+      "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "streak": 18
+    },
+    {
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "lang": "Python",
+      "stars": 22354,
+      "delta": 4478,
+      "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "streak": 15
     },
     {
       "owner": "cathrynlavery",
       "repo": "diagram-design",
       "lang": "HTML",
-      "stars": 79197,
-      "delta": 4880,
+      "stars": 79564,
+      "delta": 4816,
       "desc_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "streak": 24
-    },
-    {
-      "owner": "HKUDS",
-      "repo": "CLI-Anything",
-      "lang": "Python",
-      "stars": 70999,
-      "delta": 4236,
-      "desc_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "streak": 21
-    },
-    {
-      "owner": "obra",
-      "repo": "superpowers",
-      "lang": "Shell",
-      "stars": 332855,
-      "delta": 6175,
-      "desc_en": "An agentic skills framework & software development methodology that works.",
-      "streak": 28
-    },
-    {
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
-      "lang": "TypeScript",
-      "stars": 16485,
-      "delta": 2963,
-      "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "streak": 18
+      "streak": 25
     },
     {
       "owner": "stablyai",
       "repo": "orca",
       "lang": "TypeScript",
-      "stars": 156544,
-      "delta": 14211,
+      "stars": 158283,
+      "delta": 14537,
       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "streak": 8
+      "streak": 9
     },
     {
-      "owner": "toeverything",
-      "repo": "AFFiNE",
+      "owner": "obra",
+      "repo": "superpowers",
+      "lang": "Shell",
+      "stars": 333337,
+      "delta": 5922,
+      "desc_en": "An agentic skills framework & software development methodology that works.",
+      "streak": 29
+    },
+    {
+      "owner": "google-labs-code",
+      "repo": "stitch-skills",
       "lang": "TypeScript",
-      "stars": 82400,
-      "delta": 3257,
-      "desc_en": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "streak": 0
+      "stars": 16717,
+      "delta": 2930,
+      "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "streak": 19
     },
     {
       "owner": "yc-software",
       "repo": "qm",
       "lang": "TypeScript",
-      "stars": 16271,
-      "delta": 440,
+      "stars": 16360,
+      "delta": 530,
       "desc_en": "Multiplayer agent harness for teams",
-      "streak": 0
+      "streak": 1
     },
     {
       "owner": "cursor",
       "repo": "plugins",
       "lang": "TypeScript",
-      "stars": 21661,
-      "delta": 1667,
+      "stars": 21898,
+      "delta": 1728,
       "desc_en": "Cursor plugin specification and official plugins",
-      "streak": 24
+      "streak": 25
+    },
+    {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "lang": "TypeScript",
+      "stars": 18220,
+      "delta": 2111,
+      "desc_en": "The Open Standard for Generative UI",
+      "streak": 1
+    },
+    {
+      "owner": "mjmirza",
+      "repo": "app-store-compliance",
+      "lang": "Shell",
+      "stars": 11240,
+      "delta": 3008,
+      "desc_en": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "streak": 14
     }
   ]
 }
