@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "prev": [
     "2026-10-02",
     "2026-10-07",
@@ -53,206 +53,297 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "daily": [
+    {
+      "owner": "ChromeDevTools",
+      "repo": "chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "stars": 62335,
+      "delta": 398,
+      "desc_en": "Chrome DevTools for coding agents",
+      "streak": 24
+    },
+    {
+      "owner": "helm",
+      "repo": "helm",
+      "lang": "Go",
+      "stars": 30762,
+      "delta": 23,
+      "desc_en": "The Kubernetes Package Manager",
+      "streak": 0
+    },
     {
       "owner": "RinDig",
       "repo": "icm-architect",
       "lang": "Python",
-      "stars": 9225,
-      "delta": 1293,
+      "stars": 10149,
+      "delta": 1709,
       "desc_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "streak": 1
-    },
-    {
-      "owner": "Niko1221",
-      "repo": "Strata",
-      "lang": "C++",
-      "stars": 56698,
-      "delta": 2852,
-      "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "streak": 2
     },
     {
-      "owner": "bitcoin",
-      "repo": "bitcoin",
-      "lang": "C++",
-      "stars": 92128,
-      "delta": 573,
-      "desc_en": "Bitcoin Core integration/staging tree",
+      "owner": "ruvnet",
+      "repo": "ruflo",
+      "lang": "TypeScript",
+      "stars": 83476,
+      "delta": 129,
+      "desc_en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "streak": 11
+    },
+    {
+      "owner": "prettier",
+      "repo": "prettier",
+      "lang": "JavaScript",
+      "stars": 52728,
+      "delta": 19,
+      "desc_en": "Prettier is an opinionated code formatter.",
       "streak": 0
+    },
+    {
+      "owner": "fluxcd",
+      "repo": "flux2",
+      "lang": "Go",
+      "stars": 8729,
+      "delta": 13,
+      "desc_en": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "streak": 0
+    },
+    {
+      "owner": "rohitg00",
+      "repo": "ai-engineering-from-scratch",
+      "lang": "Python",
+      "stars": 82505,
+      "delta": 219,
+      "desc_en": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "streak": 1
     },
     {
       "owner": "thesysdev",
       "repo": "openui",
       "lang": "TypeScript",
-      "stars": 20905,
-      "delta": 1306,
+      "stars": 21677,
+      "delta": 1187,
       "desc_en": "The Open Standard for Generative UI",
+      "streak": 4
+    },
+    {
+      "owner": "elastic",
+      "repo": "elasticsearch",
+      "lang": "Java",
+      "stars": 79125,
+      "delta": 18,
+      "desc_en": "Free and Open Source, Distributed, RESTful Search Engine",
+      "streak": 0
+    },
+    {
+      "owner": "nodejs",
+      "repo": "node",
+      "lang": "JavaScript",
+      "stars": 123762,
+      "delta": 45,
+      "desc_en": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "streak": 0
+    },
+    {
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "lang": "Rust",
+      "stars": 13373,
+      "delta": 1409,
+      "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "streak": 1
+    },
+    {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "lang": "Python",
+      "stars": 9286,
+      "delta": 714,
+      "desc_en": "Autonomous Hacking Agent for Red Team",
       "streak": 3
     },
     {
-      "owner": "Infisical",
-      "repo": "infisical",
-      "lang": "TypeScript",
-      "stars": 33183,
-      "delta": 582,
-      "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "owner": "unslothai",
+      "repo": "unsloth",
+      "lang": "Python",
+      "stars": 82591,
+      "delta": 465,
+      "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "streak": 3
+    },
+    {
+      "owner": "rancher",
+      "repo": "rancher",
+      "lang": "Go",
+      "stars": 26241,
+      "delta": 14,
+      "desc_en": "Complete container management platform",
+      "streak": 0
+    },
+    {
+      "owner": "goharbor",
+      "repo": "harbor",
+      "lang": "Go",
+      "stars": 30068,
+      "delta": 24,
+      "desc_en": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "streak": 0
+    },
+    {
+      "owner": "zeux",
+      "repo": "meshoptimizer",
+      "lang": "C++",
+      "stars": 9342,
+      "delta": 27,
+      "desc_en": "Mesh optimization library that makes meshes smaller and faster to render",
       "streak": 0
     },
     {
       "owner": "jesdga95",
       "repo": "basalt",
       "lang": "C++",
-      "stars": 4200,
-      "delta": 523,
+      "stars": 4670,
+      "delta": 618,
       "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "streak": 1
-    },
-    {
-      "owner": "magnitudedev",
-      "repo": "magnitude",
-      "lang": "Rust",
-      "stars": 12109,
-      "delta": 1026,
-      "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "streak": 0
-    },
-    {
-      "owner": "unslothai",
-      "repo": "unsloth",
-      "lang": "Python",
-      "stars": 82225,
-      "delta": 483,
-      "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "streak": 2
     },
     {
-      "owner": "jundot",
-      "repo": "omlx",
-      "lang": "Python",
-      "stars": 25062,
-      "delta": 305,
-      "desc_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "streak": 2
-    },
-    {
-      "owner": "lukasz-madon",
-      "repo": "awesome-remote-job",
-      "lang": "-",
-      "stars": 54655,
-      "delta": 1780,
-      "desc_en": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "owner": "prometheus",
+      "repo": "prometheus",
+      "lang": "Go",
+      "stars": 68432,
+      "delta": 43,
+      "desc_en": "The Prometheus monitoring system and time series database.",
       "streak": 0
     },
     {
-      "owner": "flectar",
-      "repo": "mail",
-      "lang": "Rust",
-      "stars": 3246,
-      "delta": 270,
-      "desc_en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "owner": "grafana",
+      "repo": "loki",
+      "lang": "Go",
+      "stars": 29557,
+      "delta": 29,
+      "desc_en": "Like Prometheus, but for logs.",
       "streak": 0
     },
     {
       "owner": "jackwener",
       "repo": "OpenCLI",
       "lang": "JavaScript",
-      "stars": 32379,
-      "delta": 124,
-      "desc_en": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
-      "streak": 0
+      "stars": 32855,
+      "delta": 575,
+      "desc_en": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "streak": 1
     },
     {
-      "owner": "ChromeDevTools",
-      "repo": "chrome-devtools-mcp",
-      "lang": "TypeScript",
-      "stars": 61877,
-      "delta": 432,
-      "desc_en": "Chrome DevTools for coding agents",
-      "streak": 23
-    },
-    {
-      "owner": "avelino",
-      "repo": "awesome-go",
-      "lang": "Go",
-      "stars": 198298,
-      "delta": 219,
-      "desc_en": "A curated list of awesome Go frameworks, libraries and software",
-      "streak": 0
-    },
-    {
-      "owner": "tt-a1i",
-      "repo": "archify",
-      "lang": "JavaScript",
-      "stars": 105775,
-      "delta": 712,
-      "desc_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "streak": 0
-    },
-    {
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
+      "owner": "andrewyng",
+      "repo": "openworker",
       "lang": "Python",
-      "stars": 8713,
-      "delta": 684,
-      "desc_en": "Autonomous Hacking Agent for Red Team",
+      "stars": 22258,
+      "delta": 247,
+      "desc_en": "",
       "streak": 2
     }
   ],
   "weekly": [
     {
-      "owner": "anthropics",
-      "repo": "formal-math",
-      "lang": "Lean",
-      "stars": 2252,
-      "delta": 1039,
-      "desc_en": "",
-      "streak": 3
-    },
-    {
       "owner": "VoltAgent",
       "repo": "awesome-design-md",
       "lang": "-",
-      "stars": 137001,
-      "delta": 6680,
+      "stars": 137654,
+      "delta": 7273,
       "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "streak": 3
+      "streak": 4
     },
     {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "lang": "TypeScript",
-      "stars": 20905,
-      "delta": 4419,
-      "desc_en": "The Open Standard for Generative UI",
-      "streak": 3
-    },
-    {
-      "owner": "stablyai",
-      "repo": "orca",
-      "lang": "TypeScript",
-      "stars": 164308,
-      "delta": 15894,
-      "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "streak": 11
+      "owner": "anthropics",
+      "repo": "formal-math",
+      "lang": "Lean",
+      "stars": 2328,
+      "delta": 804,
+      "desc_en": "",
+      "streak": 4
     },
     {
       "owner": "p-e-w",
       "repo": "heretic",
       "lang": "Python",
-      "stars": 46309,
-      "delta": 2245,
+      "stars": 46463,
+      "delta": 1942,
       "desc_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "streak": 5
+      "streak": 6
+    },
+    {
+      "owner": "jesdga95",
+      "repo": "basalt",
+      "lang": "C++",
+      "stars": 4670,
+      "delta": 1879,
+      "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
+      "streak": 2
+    },
+    {
+      "owner": "stablyai",
+      "repo": "orca",
+      "lang": "TypeScript",
+      "stars": 167039,
+      "delta": 17137,
+      "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "streak": 12
+    },
+    {
+      "owner": "andrewyng",
+      "repo": "openworker",
+      "lang": "Python",
+      "stars": 22258,
+      "delta": 2300,
+      "desc_en": "",
+      "streak": 2
+    },
+    {
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "lang": "Rust",
+      "stars": 13373,
+      "delta": 3172,
+      "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "streak": 1
+    },
+    {
+      "owner": "bitcoin",
+      "repo": "bitcoin",
+      "lang": "C++",
+      "stars": 92232,
+      "delta": 1486,
+      "desc_en": "Bitcoin Core integration/staging tree",
+      "streak": 0
+    },
+    {
+      "owner": "jundot",
+      "repo": "omlx",
+      "lang": "Python",
+      "stars": 25181,
+      "delta": 1007,
+      "desc_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "streak": 3
+    },
+    {
+      "owner": "mvanhorn",
+      "repo": "last30days-skill",
+      "lang": "Python",
+      "stars": 82469,
+      "delta": 3692,
+      "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "streak": 21
     },
     {
       "owner": "kunkundi",
       "repo": "crossdesk",
       "lang": "C++",
-      "stars": 12518,
-      "delta": 2738,
+      "stars": 12825,
+      "delta": 2514,
       "desc_en": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "streak": 0
     },
@@ -260,73 +351,37 @@
       "owner": "zhouxiaoka",
       "repo": "autoclip",
       "lang": "Python",
-      "stars": 23119,
-      "delta": 3834,
+      "stars": 23425,
+      "delta": 3360,
       "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "streak": 17
-    },
-    {
-      "owner": "mvanhorn",
-      "repo": "last30days-skill",
-      "lang": "Python",
-      "stars": 82049,
-      "delta": 3959,
-      "desc_en": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "streak": 20
-    },
-    {
-      "owner": "cathrynlavery",
-      "repo": "diagram-design",
-      "lang": "HTML",
-      "stars": 80496,
-      "delta": 4403,
-      "desc_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "streak": 27
-    },
-    {
-      "owner": "jesdga95",
-      "repo": "basalt",
-      "lang": "C++",
-      "stars": 4200,
-      "delta": 1296,
-      "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "streak": 1
-    },
-    {
-      "owner": "elementalsouls",
-      "repo": "Claude-BugHunter",
-      "lang": "Python",
-      "stars": 36460,
-      "delta": 6959,
-      "desc_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "streak": 18
     },
     {
       "owner": "cursor",
       "repo": "plugins",
       "lang": "TypeScript",
-      "stars": 22372,
-      "delta": 1750,
+      "stars": 22590,
+      "delta": 1782,
       "desc_en": "Cursor plugin specification and official plugins",
-      "streak": 27
+      "streak": 28
     },
     {
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
+      "owner": "cathrynlavery",
+      "repo": "diagram-design",
+      "lang": "HTML",
+      "stars": 80859,
+      "delta": 3943,
+      "desc_en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "streak": 28
+    },
+    {
+      "owner": "Infisical",
+      "repo": "infisical",
       "lang": "TypeScript",
-      "stars": 17236,
-      "delta": 2534,
-      "desc_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "streak": 21
-    },
-    {
-      "owner": "obra",
-      "repo": "superpowers",
-      "lang": "Shell",
-      "stars": 334584,
-      "delta": 5405,
-      "desc_en": "An agentic skills framework & software development methodology that works.",
-      "streak": 31
+      "stars": 33406,
+      "delta": 2408,
+      "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "streak": 0
     }
   ]
 }
