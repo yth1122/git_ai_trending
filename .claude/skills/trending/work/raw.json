@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "prev": [
     "2026-10-02",
     "2026-10-07",
@@ -57,142 +57,116 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "daily": [
     {
       "owner": "mksglu",
       "repo": "context-mode",
       "lang": "JavaScript",
-      "stars": 37260,
-      "delta": 468,
+      "stars": 38178,
+      "delta": 1274,
       "desc_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "streak": 12
+      "streak": 13
     },
     {
-      "owner": "cloudflare",
-      "repo": "security-audit-skill",
-      "lang": "JavaScript",
-      "stars": 85712,
-      "delta": 462,
-      "desc_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "streak": 19
+      "owner": "zed-industries",
+      "repo": "gpui",
+      "lang": "Rust",
+      "stars": 6176,
+      "delta": 649,
+      "desc_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "streak": 0
     },
     {
       "owner": "langbot-app",
       "repo": "LangBot",
       "lang": "Python",
-      "stars": 23440,
-      "delta": 1556,
+      "stars": 24149,
+      "delta": 927,
       "desc_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "streak": 2
+      "streak": 3
     },
     {
-      "owner": "koala73",
-      "repo": "worldmonitor",
-      "lang": "TypeScript",
-      "stars": 93171,
-      "delta": 675,
-      "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "streak": 0
-    },
-    {
-      "owner": "KKKKhazix",
-      "repo": "khazix-skills",
-      "lang": "Python",
-      "stars": 23611,
-      "delta": 178,
-      "desc_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "streak": 0
-    },
-    {
-      "owner": "hindsightai",
-      "repo": "hindsight",
-      "lang": "Python",
-      "stars": 71120,
-      "delta": 1279,
-      "desc_en": "Hindsight: Agent Memory That Learns",
-      "streak": 2
-    },
-    {
-      "owner": "forcedotcom",
-      "repo": "sf-skills",
-      "lang": "Python",
-      "stars": 1572,
-      "delta": 213,
-      "desc_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "streak": 1
-    },
-    {
-      "owner": "MiniMax-AI",
-      "repo": "minimax-code",
-      "lang": "TypeScript",
-      "stars": 3436,
-      "delta": 413,
-      "desc_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "streak": 1
-    },
-    {
-      "owner": "MervinPraison",
-      "repo": "PraisonAI",
-      "lang": "Python",
-      "stars": 10115,
-      "delta": 24,
-      "desc_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "streak": 0
-    },
-    {
-      "owner": "DietrichGebert",
-      "repo": "ponytail",
-      "lang": "JavaScript",
-      "stars": 209816,
-      "delta": 643,
-      "desc_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "streak": 4
-    },
-    {
-      "owner": "weave-os",
-      "repo": "router",
+      "owner": "BaaRai",
+      "repo": "ARTEX",
       "lang": "Go",
-      "stars": 6118,
-      "delta": 33,
-      "desc_en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "stars": 39563,
+      "delta": 1090,
+      "desc_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "streak": 0
     },
     {
       "owner": "PathOfBuildingCommunity",
       "repo": "PathOfBuilding-PoE2",
       "lang": "Lua",
-      "stars": 2129,
-      "delta": 17,
+      "stars": 2224,
+      "delta": 108,
       "desc_en": "",
       "streak": 0
     },
     {
-      "owner": "XiaomingX",
-      "repo": "ai-money-maker-handbook",
-      "lang": "CSS",
-      "stars": 12420,
-      "delta": 1312,
-      "desc_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "owner": "cloudflare",
+      "repo": "security-audit-skill",
+      "lang": "JavaScript",
+      "stars": 86474,
+      "delta": 1416,
+      "desc_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "streak": 20
+    },
+    {
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "lang": "TypeScript",
+      "stars": 93700,
+      "delta": 607,
+      "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "streak": 0
     },
     {
-      "owner": "zed-industries",
-      "repo": "gpui",
-      "lang": "Rust",
-      "stars": 5628,
-      "delta": 1080,
-      "desc_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "streak": 0
+      "owner": "CopilotKit",
+      "repo": "OpenBot",
+      "lang": "TypeScript",
+      "stars": 15626,
+      "delta": 229,
+      "desc_en": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "streak": 3
     },
     {
-      "owner": "xtool-org",
-      "repo": "xtool",
-      "lang": "Swift",
-      "stars": 17646,
-      "delta": 530,
-      "desc_en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "lang": "Python",
+      "stars": 271279,
+      "delta": 342,
+      "desc_en": "The agent that grows with you",
+      "streak": 1
+    },
+    {
+      "owner": "DietrichGebert",
+      "repo": "ponytail",
+      "lang": "JavaScript",
+      "stars": 210964,
+      "delta": 1109,
+      "desc_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "streak": 5
+    },
+    {
+      "owner": "weave-os",
+      "repo": "router",
+      "lang": "Go",
+      "stars": 6387,
+      "delta": 293,
+      "desc_en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "streak": 1
+    },
+    {
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "lang": "TypeScript",
+      "stars": 10285,
+      "delta": 1618,
+      "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "streak": 0
     }
   ],
@@ -201,163 +175,154 @@
       "owner": "magnitudedev",
       "repo": "magnitude",
       "lang": "Rust",
-      "stars": 17886,
-      "delta": 7587,
+      "stars": 18566,
+      "delta": 8325,
       "desc_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "streak": 4
+      "streak": 5
     },
     {
       "owner": "jesdga95",
       "repo": "basalt",
       "lang": "C++",
-      "stars": 6248,
-      "delta": 3232,
+      "stars": 6539,
+      "delta": 3362,
       "desc_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "streak": 5
-    },
-    {
-      "owner": "thesysdev",
-      "repo": "openui",
-      "lang": "TypeScript",
-      "stars": 22911,
-      "delta": 5928,
-      "desc_en": "The Open Standard for Generative UI",
-      "streak": 7
-    },
-    {
-      "owner": "Niko1221",
-      "repo": "Strata",
-      "lang": "C++",
-      "stars": 61006,
-      "delta": 9831,
-      "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "streak": 5
-    },
-    {
-      "owner": "andrewyng",
-      "repo": "openworker",
-      "lang": "Python",
-      "stars": 23253,
-      "delta": 2919,
-      "desc_en": "",
-      "streak": 5
-    },
-    {
-      "owner": "VoltAgent",
-      "repo": "awesome-design-md",
-      "lang": "-",
-      "stars": 139373,
-      "delta": 6685,
-      "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "streak": 7
+      "streak": 6
     },
     {
       "owner": "BitterSecurity",
       "repo": "Decepticon",
       "lang": "Python",
-      "stars": 11133,
-      "delta": 3748,
+      "stars": 11337,
+      "delta": 3784,
       "desc_en": "Autonomous Hacking Agent for Red Team",
+      "streak": 7
+    },
+    {
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "lang": "Python",
+      "stars": 24149,
+      "delta": 4248,
+      "desc_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "streak": 3
+    },
+    {
+      "owner": "thesysdev",
+      "repo": "openui",
+      "lang": "TypeScript",
+      "stars": 23228,
+      "delta": 5302,
+      "desc_en": "The Open Standard for Generative UI",
+      "streak": 8
+    },
+    {
+      "owner": "Niko1221",
+      "repo": "Strata",
+      "lang": "C++",
+      "stars": 61870,
+      "delta": 9798,
+      "desc_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "streak": 6
     },
     {
-      "owner": "jundot",
-      "repo": "omlx",
+      "owner": "andrewyng",
+      "repo": "openworker",
       "lang": "Python",
-      "stars": 25530,
-      "delta": 1236,
-      "desc_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": 23382,
+      "delta": 2656,
+      "desc_en": "",
       "streak": 6
     },
     {
       "owner": "Infisical",
       "repo": "infisical",
       "lang": "TypeScript",
-      "stars": 33812,
-      "delta": 2684,
+      "stars": 33937,
+      "delta": 2254,
       "desc_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "streak": 0
-    },
-    {
-      "owner": "langbot-app",
-      "repo": "LangBot",
-      "lang": "Python",
-      "stars": 23440,
-      "delta": 3346,
-      "desc_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "streak": 2
-    },
-    {
-      "owner": "ArnasDon",
-      "repo": "wacrm",
-      "lang": "TypeScript",
-      "stars": 4436,
-      "delta": 1497,
-      "desc_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "streak": 0
     },
     {
       "owner": "stablyai",
       "repo": "orca",
       "lang": "TypeScript",
-      "stars": 176667,
-      "delta": 19578,
+      "stars": 178330,
+      "delta": 19818,
       "desc_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "streak": 15
+      "streak": 16
     },
     {
-      "owner": "bitcoin",
-      "repo": "bitcoin",
-      "lang": "C++",
-      "stars": 92369,
-      "delta": 1547,
-      "desc_en": "Bitcoin Core integration/staging tree",
-      "streak": 0
-    },
-    {
-      "owner": "jackwener",
-      "repo": "OpenCLI",
+      "owner": "mksglu",
+      "repo": "context-mode",
       "lang": "JavaScript",
-      "stars": 33212,
-      "delta": 1558,
-      "desc_en": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "stars": 38178,
+      "delta": 2655,
+      "desc_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "streak": 13
+    },
+    {
+      "owner": "jundot",
+      "repo": "omlx",
+      "lang": "Python",
+      "stars": 25610,
+      "delta": 1245,
+      "desc_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "streak": 7
+    },
+    {
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "lang": "-",
+      "stars": 139820,
+      "delta": 5515,
+      "desc_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "streak": 8
+    },
+    {
+      "owner": "PurpleDoubleD",
+      "repo": "locally-uncensored",
+      "lang": "TypeScript",
+      "stars": 8267,
+      "delta": 3177,
+      "desc_en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "streak": 2
     },
     {
       "owner": "unslothai",
       "repo": "unsloth",
       "lang": "Python",
-      "stars": 83531,
-      "delta": 2539,
+      "stars": 83737,
+      "delta": 2659,
       "desc_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "streak": 6
+      "streak": 7
     },
     {
-      "owner": "ethanplusai",
-      "repo": "sellbird",
-      "lang": "Python",
-      "stars": 10709,
-      "delta": 2247,
-      "desc_en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "streak": 1
-    },
-    {
-      "owner": "dmtrKovalenko",
-      "repo": "fframes",
-      "lang": "Rust",
-      "stars": 6859,
-      "delta": 1748,
-      "desc_en": "programmatic video rendering framework that is actually fast",
+      "owner": "bitcoin",
+      "repo": "bitcoin",
+      "lang": "C++",
+      "stars": 92404,
+      "delta": 1291,
+      "desc_en": "Bitcoin Core integration/staging tree",
       "streak": 0
     },
     {
-      "owner": "figma",
-      "repo": "mcp-server-guide",
-      "lang": "Python",
-      "stars": 2621,
-      "delta": 336,
-      "desc_en": "A guide on how to use the Figma MCP server",
-      "streak": 3
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "lang": "TypeScript",
+      "stars": 93700,
+      "delta": 1817,
+      "desc_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "streak": 0
+    },
+    {
+      "owner": "ArnasDon",
+      "repo": "wacrm",
+      "lang": "TypeScript",
+      "stars": 4625,
+      "delta": 1389,
+      "desc_en": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "streak": 0
     }
   ]
 }
