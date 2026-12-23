@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "prev": [
     "2026-10-02",
     "2026-10-07",
@@ -68,187 +68,215 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "daily": [
     {
-      "owner": "NVIDIA",
-      "repo": "NOCA",
+      "owner": "mlflow",
+      "repo": "mlflow",
       "lang": "Python",
-      "stars": 8663,
-      "delta": 2494,
-      "desc_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 29401,
+      "delta": 14,
+      "desc_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "streak": 0
     },
     {
-      "owner": "google",
-      "repo": "GNM",
+      "owner": "pydantic",
+      "repo": "pydantic",
       "lang": "Python",
-      "stars": 8184,
-      "delta": 2300,
-      "desc_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 30101,
+      "delta": 32,
+      "desc_en": "Data validation using Python type hints",
       "streak": 0
     },
     {
-      "owner": "deepseek-ai",
-      "repo": "3FS",
-      "lang": "C++",
-      "stars": 12115,
-      "delta": 568,
-      "desc_en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "owner": "apache",
+      "repo": "kafka",
+      "lang": "Java",
+      "stars": 34430,
+      "delta": 11,
+      "desc_en": "Apache Kafka - A distributed event streaming platform",
       "streak": 0
     },
     {
-      "owner": "kalil0321",
-      "repo": "reverse-api-engineer",
-      "lang": "Python",
-      "stars": 7759,
-      "delta": 457,
-      "desc_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "streak": 0
-    },
-    {
-      "owner": "google",
-      "repo": "skills",
-      "lang": "Python",
-      "stars": 26710,
-      "delta": 109,
-      "desc_en": "Agent Skills for Google products and technologies",
-      "streak": 5
-    },
-    {
-      "owner": "HKUDS",
-      "repo": "Vibe-Trading",
-      "lang": "Python",
-      "stars": 42394,
-      "delta": 829,
-      "desc_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "streak": 2
-    },
-    {
-      "owner": "NVIDIA",
-      "repo": "garak",
-      "lang": "Python",
-      "stars": 12504,
-      "delta": 1024,
-      "desc_en": "the LLM vulnerability scanner",
-      "streak": 1
-    },
-    {
-      "owner": "google-research",
-      "repo": "harness2",
-      "lang": "Python",
-      "stars": 32394,
-      "delta": 516,
-      "desc_en": "",
-      "streak": 0
-    },
-    {
-      "owner": "alibaba",
-      "repo": "open-code-review",
-      "lang": "Go",
-      "stars": 59974,
-      "delta": 55,
-      "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "streak": 20
-    },
-    {
-      "owner": "openhackai",
-      "repo": "OpenHack",
+      "owner": "solidjs",
+      "repo": "solid",
       "lang": "TypeScript",
-      "stars": 4955,
-      "delta": 1088,
-      "desc_en": "The #1 Open Source Pentest Harness",
-      "streak": 2
+      "stars": 37174,
+      "delta": 0,
+      "desc_en": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "streak": 0
     },
     {
-      "owner": "MengTo",
-      "repo": "Skills",
-      "lang": "HTML",
-      "stars": 13141,
-      "delta": 918,
-      "desc_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "streak": 1
-    },
-    {
-      "owner": "1jehuang",
-      "repo": "jcode",
-      "lang": "Rust",
-      "stars": 23732,
-      "delta": 336,
-      "desc_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "streak": 2
-    },
-    {
-      "owner": "twbs",
-      "repo": "bootstrap",
+      "owner": "sveltejs",
+      "repo": "svelte",
       "lang": "JavaScript",
-      "stars": 175380,
-      "delta": 16,
-      "desc_en": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "stars": 90219,
+      "delta": 18,
+      "desc_en": "web development for the rest of us",
+      "streak": 0
+    },
+    {
+      "owner": "golang",
+      "repo": "go",
+      "lang": "Go",
+      "stars": 138379,
+      "delta": 45,
+      "desc_en": "The Go programming language",
+      "streak": 0
+    },
+    {
+      "owner": "dmlc",
+      "repo": "xgboost",
+      "lang": "C++",
+      "stars": 29148,
+      "delta": 5,
+      "desc_en": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "streak": 0
+    },
+    {
+      "owner": "vllm-project",
+      "repo": "vllm",
+      "lang": "Python",
+      "stars": 99407,
+      "delta": 55,
+      "desc_en": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "streak": 3
+    },
+    {
+      "owner": "n8n-io",
+      "repo": "n8n",
+      "lang": "TypeScript",
+      "stars": 215102,
+      "delta": 137,
+      "desc_en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "streak": 0
+    },
+    {
+      "owner": "electron",
+      "repo": "electron",
+      "lang": "C++",
+      "stars": 124495,
+      "delta": 43,
+      "desc_en": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "streak": 0
+    },
+    {
+      "owner": "eslint",
+      "repo": "eslint",
+      "lang": "JavaScript",
+      "stars": 27767,
+      "delta": 4,
+      "desc_en": "Find and fix problems in your JavaScript code.",
+      "streak": 0
+    },
+    {
+      "owner": "ruvnet",
+      "repo": "RuView",
+      "lang": "Rust",
+      "stars": 110029,
+      "delta": 676,
+      "desc_en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "streak": 0
+    },
+    {
+      "owner": "gohugoio",
+      "repo": "hugo",
+      "lang": "Go",
+      "stars": 90845,
+      "delta": 14,
+      "desc_en": "The world’s fastest framework for building websites.",
       "streak": 0
     },
     {
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
       "lang": "Python",
-      "stars": 167284,
-      "delta": 415,
+      "stars": 168490,
+      "delta": 1255,
       "desc_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "streak": 1
+    },
+    {
+      "owner": "mongodb",
+      "repo": "mongo",
+      "lang": "C++",
+      "stars": 28768,
+      "delta": 23,
+      "desc_en": "The MongoDB Database",
       "streak": 0
     },
     {
-      "owner": "fastrepl",
-      "repo": "anarlog",
-      "lang": "Rust",
-      "stars": 13244,
-      "delta": 803,
-      "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "streak": 4
+      "owner": "keycloak",
+      "repo": "keycloak",
+      "lang": "Java",
+      "stars": 38563,
+      "delta": 24,
+      "desc_en": "Open Source Identity and Access Management For Modern Applications and Services",
+      "streak": 0
+    },
+    {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "lang": "Python",
+      "stars": 8547,
+      "delta": 851,
+      "desc_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "streak": 1
+    },
+    {
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "lang": "Python",
+      "stars": 11125,
+      "delta": 2976,
+      "desc_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "streak": 1
     },
     {
       "owner": "earendil-works",
       "repo": "pi",
       "lang": "TypeScript",
-      "stars": 128512,
-      "delta": 310,
+      "stars": 128952,
+      "delta": 534,
       "desc_en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "streak": 1
+      "streak": 2
     },
     {
-      "owner": "Jakubantalik",
-      "repo": "transitions.dev",
-      "lang": "HTML",
-      "stars": 7440,
-      "delta": 298,
-      "desc_en": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "owner": "appwrite",
+      "repo": "appwrite",
+      "lang": "TypeScript",
+      "stars": 59199,
+      "delta": 34,
+      "desc_en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "streak": 0
     },
     {
-      "owner": "vitejs",
-      "repo": "vite",
-      "lang": "TypeScript",
-      "stars": 84776,
-      "delta": 158,
-      "desc_en": "Next generation frontend tooling. It's fast!",
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "lang": "Go",
+      "stars": 60341,
+      "delta": 419,
+      "desc_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "streak": 21
+    },
+    {
+      "owner": "mrdoob",
+      "repo": "three.js",
+      "lang": "JavaScript",
+      "stars": 122262,
+      "delta": 149,
+      "desc_en": "JavaScript 3D Library.",
       "streak": 0
     },
     {
-      "owner": "Leonxlnx",
-      "repo": "cinetic",
-      "lang": "TypeScript",
-      "stars": 10406,
-      "delta": 1932,
-      "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "streak": 4
-    },
-    {
-      "owner": "hacksider",
-      "repo": "Deep-Live-Cam",
-      "lang": "Python",
-      "stars": 100623,
-      "delta": 412,
-      "desc_en": "real time face swap and one-click video deepfake with only a single image",
+      "owner": "evanw",
+      "repo": "esbuild",
+      "lang": "Go",
+      "stars": 40298,
+      "delta": 4,
+      "desc_en": "An extremely fast bundler for the web",
       "streak": 0
     }
   ],
@@ -257,136 +285,127 @@
       "owner": "Leonxlnx",
       "repo": "cinetic",
       "lang": "TypeScript",
-      "stars": 10406,
-      "delta": 6203,
+      "stars": 11577,
+      "delta": 8028,
       "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "streak": 4
+      "streak": 5
     },
     {
       "owner": "openai",
       "repo": "plugins",
       "lang": "JavaScript",
-      "stars": 12789,
-      "delta": 3891,
+      "stars": 12929,
+      "delta": 3920,
       "desc_en": "OpenAI Plugins",
-      "streak": 8
+      "streak": 9
     },
     {
       "owner": "shanraisshan",
       "repo": "claude-code-best-practice",
       "lang": "HTML",
-      "stars": 75177,
-      "delta": 4857,
+      "stars": 75435,
+      "delta": 5211,
       "desc_en": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "streak": 6
-    },
-    {
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
-      "lang": "Python",
-      "stars": 22629,
-      "delta": 8514,
-      "desc_en": "Autonomous Hacking Agent for Red Team",
-      "streak": 17
+      "streak": 7
     },
     {
       "owner": "deepseek-ai",
       "repo": "3FS",
       "lang": "C++",
-      "stars": 12115,
-      "delta": 830,
+      "stars": 12539,
+      "delta": 1383,
       "desc_en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "streak": 0
-    },
-    {
-      "owner": "danieldaeschle",
-      "repo": "rusty-teams",
-      "lang": "Rust",
-      "stars": 3770,
-      "delta": 2750,
-      "desc_en": "A fast, native Microsoft Teams chat client.",
-      "streak": 0
-    },
-    {
-      "owner": "Ray-lea",
-      "repo": "Argus",
-      "lang": "Rust",
-      "stars": 32834,
-      "delta": 11237,
-      "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "streak": 0
-    },
-    {
-      "owner": "google-gemini",
-      "repo": "gemini-skills",
-      "lang": "Python",
-      "stars": 7759,
-      "delta": 2247,
-      "desc_en": "Skills for the Gemini API, SDK and model/agent interactions",
-      "streak": 5
-    },
-    {
-      "owner": "twobirdsfly",
-      "repo": "Hentai-Park",
-      "lang": "TypeScript",
-      "stars": 24360,
-      "delta": 9060,
-      "desc_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "streak": 0
     },
     {
       "owner": "fastrepl",
       "repo": "anarlog",
       "lang": "Rust",
-      "stars": 13244,
-      "delta": 2079,
+      "stars": 13809,
+      "delta": 2823,
       "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "streak": 4
+      "streak": 5
     },
     {
-      "owner": "mattpocock",
-      "repo": "skills",
-      "lang": "Shell",
-      "stars": 355434,
-      "delta": 7815,
-      "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
-      "streak": 30
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "lang": "Python",
+      "stars": 7878,
+      "delta": 2379,
+      "desc_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "streak": 6
+    },
+    {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "lang": "Python",
+      "stars": 23178,
+      "delta": 7614,
+      "desc_en": "Autonomous Hacking Agent for Red Team",
+      "streak": 18
+    },
+    {
+      "owner": "Ray-lea",
+      "repo": "Argus",
+      "lang": "Rust",
+      "stars": 34584,
+      "delta": 11708,
+      "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "streak": 0
+    },
+    {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "lang": "Python",
+      "stars": 8547,
+      "delta": 1718,
+      "desc_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "streak": 1
     },
     {
       "owner": "commaai",
       "repo": "openpilot",
       "lang": "Python",
-      "stars": 66564,
-      "delta": 2104,
+      "stars": 66653,
+      "delta": 2160,
       "desc_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "streak": 0
-    },
-    {
-      "owner": "horizon-rust",
-      "repo": "horizon",
-      "lang": "Rust",
-      "stars": 15761,
-      "delta": 3261,
-      "desc_en": "Minecraft 26.3 rewritten in Rust.",
-      "streak": 0
-    },
-    {
-      "owner": "0x4m4",
-      "repo": "hexstrike-ai",
-      "lang": "Python",
-      "stars": 16425,
-      "delta": 1794,
-      "desc_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "streak": 1
     },
     {
       "owner": "HKUDS",
       "repo": "Vibe-Trading",
       "lang": "Python",
-      "stars": 42394,
-      "delta": 1452,
+      "stars": 43130,
+      "delta": 2103,
       "desc_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "streak": 3
+    },
+    {
+      "owner": "sickn33",
+      "repo": "agentic-awesome-skills",
+      "lang": "Python",
+      "stars": 54688,
+      "delta": 2515,
+      "desc_en": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "streak": 3
+    },
+    {
+      "owner": "0x4m4",
+      "repo": "hexstrike-ai",
+      "lang": "Python",
+      "stars": 16558,
+      "delta": 1867,
+      "desc_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "streak": 2
+    },
+    {
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "stars": 356199,
+      "delta": 7707,
+      "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
+      "streak": 31
     }
   ]
 }
