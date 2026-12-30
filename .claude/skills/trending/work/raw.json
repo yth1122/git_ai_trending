@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "prev": [
     "2026-10-02",
     "2026-10-07",
@@ -74,107 +74,108 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "daily": [
     {
       "owner": "0x0funky",
       "repo": "agent-sprite-forge",
       "lang": "Python",
-      "stars": 10968,
-      "delta": 1492,
+      "stars": 13018,
+      "delta": 2086,
       "desc_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "streak": 3
-    },
-    {
-      "owner": "Thysrael",
-      "repo": "Horizon",
-      "lang": "Python",
-      "stars": 22759,
-      "delta": 1853,
-      "desc_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "streak": 5
-    },
-    {
-      "owner": "thisnick",
-      "repo": "agent-wechat",
-      "lang": "Rust",
-      "stars": 3766,
-      "delta": 841,
-      "desc_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "streak": 0
+      "streak": 4
     },
     {
       "owner": "BitterSecurity",
       "repo": "Decepticon",
       "lang": "Python",
-      "stars": 28405,
-      "delta": 1546,
+      "stars": 30394,
+      "delta": 2508,
       "desc_en": "Autonomous Hacking Agent for Red Team",
-      "streak": 19
+      "streak": 20
     },
     {
-      "owner": "NVIDIA",
-      "repo": "warp",
+      "owner": "Thysrael",
+      "repo": "Horizon",
       "lang": "Python",
-      "stars": 8736,
-      "delta": 680,
-      "desc_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "streak": 0
+      "stars": 23779,
+      "delta": 1197,
+      "desc_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "streak": 6
     },
     {
-      "owner": "lusor-ai",
-      "repo": "lusor",
+      "owner": "thisnick",
+      "repo": "agent-wechat",
+      "lang": "Rust",
+      "stars": 5126,
+      "delta": 1877,
+      "desc_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "streak": 1
+    },
+    {
+      "owner": "shinyobjectz",
+      "repo": "raea",
       "lang": "TypeScript",
-      "stars": 2664,
-      "delta": 920,
-      "desc_en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "streak": 1
-    },
-    {
-      "owner": "google",
-      "repo": "or-tools",
-      "lang": "C++",
-      "stars": 16589,
-      "delta": 605,
-      "desc_en": "Google's Operations Research tools:",
+      "stars": 7781,
+      "delta": 295,
+      "desc_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "streak": 0
     },
     {
-      "owner": "yushui2022",
-      "repo": "Moltskin-Browser",
-      "lang": "Python",
-      "stars": 1744,
-      "delta": 532,
-      "desc_en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "streak": 1
+      "owner": "infiniflow",
+      "repo": "ragflow",
+      "lang": "Go",
+      "stars": 96667,
+      "delta": 280,
+      "desc_en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "streak": 0
     },
     {
       "owner": "Panniantong",
       "repo": "Agent-Reach",
       "lang": "Python",
-      "stars": 128764,
-      "delta": 2232,
+      "stars": 130248,
+      "delta": 1676,
       "desc_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "streak": 4
+      "streak": 5
     },
     {
-      "owner": "opendatalab",
-      "repo": "MinerU",
-      "lang": "Python",
-      "stars": 88412,
-      "delta": 1071,
-      "desc_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "streak": 2
+      "owner": "mattpocock",
+      "repo": "skills",
+      "lang": "Shell",
+      "stars": 360794,
+      "delta": 1134,
+      "desc_en": "Skills for Real Engineers. Straight from my .agents directory.",
+      "streak": 32
     },
     {
-      "owner": "sergebulaev",
-      "repo": "linkedin-skills",
+      "owner": "pbakaus",
+      "repo": "impeccable",
+      "lang": "Rust",
+      "stars": 133007,
+      "delta": 561,
+      "desc_en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "streak": 14
+    },
+    {
+      "owner": "HeyPuter",
+      "repo": "everything",
+      "lang": "JavaScript",
+      "stars": 17490,
+      "delta": 692,
+      "desc_en": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "streak": 0
+    },
+    {
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
       "lang": "Python",
-      "stars": 8989,
-      "delta": 910,
-      "desc_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "streak": 2
+      "stars": 277509,
+      "delta": 390,
+      "desc_en": "The agent that grows with you",
+      "streak": 11
     }
   ],
   "weekly": [
@@ -182,154 +183,163 @@
       "owner": "Thysrael",
       "repo": "Horizon",
       "lang": "Python",
-      "stars": 22759,
-      "delta": 6163,
+      "stars": 23780,
+      "delta": 7285,
       "desc_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "streak": 5
+      "streak": 6
     },
     {
-      "owner": "google",
-      "repo": "GNM",
+      "owner": "NVIDIA",
+      "repo": "NOCA",
       "lang": "Python",
-      "stars": 11084,
-      "delta": 5340,
-      "desc_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "streak": 1
+      "stars": 14511,
+      "delta": 7007,
+      "desc_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "streak": 3
     },
     {
       "owner": "kalil0321",
       "repo": "reverse-api-engineer",
       "lang": "Python",
-      "stars": 14751,
-      "delta": 7825,
+      "stars": 15403,
+      "delta": 8120,
       "desc_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "streak": 6
-    },
-    {
-      "owner": "Leonxlnx",
-      "repo": "cinetic",
-      "lang": "TypeScript",
-      "stars": 15243,
-      "delta": 6968,
-      "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "streak": 10
-    },
-    {
-      "owner": "deepseek-ai",
-      "repo": "3FS",
-      "lang": "C++",
-      "stars": 13055,
-      "delta": 1672,
-      "desc_en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "streak": 2
-    },
-    {
-      "owner": "openhackai",
-      "repo": "OpenHack",
-      "lang": "TypeScript",
-      "stars": 6493,
-      "delta": 2828,
-      "desc_en": "The #1 Open Source Pentest Harness",
-      "streak": 4
-    },
-    {
-      "owner": "fastrepl",
-      "repo": "anarlog",
-      "lang": "Rust",
-      "stars": 15179,
-      "delta": 2923,
-      "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "streak": 10
-    },
-    {
-      "owner": "HKUDS",
-      "repo": "Vibe-Trading",
-      "lang": "Python",
-      "stars": 44632,
-      "delta": 3228,
-      "desc_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "streak": 8
-    },
-    {
-      "owner": "hacksider",
-      "repo": "Deep-Live-Cam",
-      "lang": "Python",
-      "stars": 102986,
-      "delta": 2978,
-      "desc_en": "real time face swap and one-click video deepfake with only a single image",
-      "streak": 4
-    },
-    {
-      "owner": "mlflow",
-      "repo": "mlflow",
-      "lang": "Python",
-      "stars": 30772,
-      "delta": 1426,
-      "desc_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "streak": 4
+      "streak": 7
     },
     {
       "owner": "0x0funky",
       "repo": "agent-sprite-forge",
       "lang": "Python",
-      "stars": 10968,
-      "delta": 3153,
+      "stars": 13021,
+      "delta": 5225,
       "desc_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "streak": 3
+      "streak": 4
     },
     {
-      "owner": "Jakubantalik",
-      "repo": "transitions.dev",
-      "lang": "HTML",
-      "stars": 8584,
-      "delta": 1405,
-      "desc_en": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-      "streak": 4
+      "owner": "hacksider",
+      "repo": "Deep-Live-Cam",
+      "lang": "Python",
+      "stars": 103236,
+      "delta": 2906,
+      "desc_en": "real time face swap and one-click video deepfake with only a single image",
+      "streak": 5
+    },
+    {
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "lang": "TypeScript",
+      "stars": 15772,
+      "delta": 5743,
+      "desc_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "streak": 11
+    },
+    {
+      "owner": "google",
+      "repo": "GNM",
+      "lang": "Python",
+      "stars": 11387,
+      "delta": 3589,
+      "desc_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "streak": 1
     },
     {
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
       "lang": "Python",
-      "stars": 174893,
-      "delta": 8272,
+      "stars": 175787,
+      "delta": 8920,
       "desc_en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "streak": 6
+    },
+    {
+      "owner": "mlflow",
+      "repo": "mlflow",
+      "lang": "Python",
+      "stars": 30858,
+      "delta": 1505,
+      "desc_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "streak": 5
     },
     {
-      "owner": "sickn33",
-      "repo": "agentic-awesome-skills",
-      "lang": "Python",
-      "stars": 55770,
-      "delta": 2473,
-      "desc_en": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "streak": 7
+      "owner": "fastrepl",
+      "repo": "anarlog",
+      "lang": "Rust",
+      "stars": 15346,
+      "delta": 2379,
+      "desc_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "streak": 11
     },
     {
-      "owner": "NVIDIA",
-      "repo": "garak",
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
       "lang": "Python",
-      "stars": 13655,
-      "delta": 2314,
-      "desc_en": "the LLM vulnerability scanner",
-      "streak": 6
+      "stars": 130250,
+      "delta": 6938,
+      "desc_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "streak": 5
     },
     {
       "owner": "Gamer92000",
       "repo": "echo-dot-assist",
       "lang": "C",
-      "stars": 4401,
-      "delta": 1556,
+      "stars": 4558,
+      "delta": 1641,
       "desc_en": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "streak": 0
     },
     {
-      "owner": "Ray-lea",
-      "repo": "Argus",
-      "lang": "Rust",
-      "stars": 42003,
-      "delta": 10904,
-      "desc_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "owner": "sergebulaev",
+      "repo": "linkedin-skills",
+      "lang": "Python",
+      "stars": 9408,
+      "delta": 2594,
+      "desc_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "streak": 3
+    },
+    {
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "lang": "Python",
+      "stars": 44858,
+      "delta": 2686,
+      "desc_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "streak": 9
+    },
+    {
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "lang": "Python",
+      "stars": 30394,
+      "delta": 7201,
+      "desc_en": "Autonomous Hacking Agent for Red Team",
+      "streak": 20
+    },
+    {
+      "owner": "anthropics",
+      "repo": "sandbox-runtime",
+      "lang": "TypeScript",
+      "stars": 8744,
+      "delta": 1075,
+      "desc_en": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "streak": 1
+    },
+    {
+      "owner": "google",
+      "repo": "or-tools",
+      "lang": "C++",
+      "stars": 16895,
+      "delta": 2132,
+      "desc_en": "Google's Operations Research tools:",
       "streak": 0
+    },
+    {
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "lang": "Python",
+      "stars": 89041,
+      "delta": 3455,
+      "desc_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "streak": 3
     }
   ]
 }
